@@ -9,4 +9,12 @@ def load_task():
     
     with open(FILE, "r",encoding="utf-8") as f:
         data = json.load(f)
+
+def save_tasks(tasks):
+    with open(FILE, "w", encoding="utf-8") as f:
+        json.dump(tasks, f, ensure_ascii=False, indent=2)
+        
+def show_tasks(tasks):
+    with open(FILE, "")
     
+
